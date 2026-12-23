@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "shotgun_api3"
+name = "test-shotgun-api3"
 # The version lives only in shotgun_api3/shotgun.py, see [tool.setuptools.dynamic].
 dynamic = ["version"]
 description = "Flow Production Tracking Python API"
